@@ -1,4 +1,4 @@
-function getStokClass(stok) {
+function jumlahStok(stok) {
   if (stok > 400) return "stok-tinggi";
   if (stok > 150) return "stok-sedang";
   return "stok-rendah";
@@ -16,7 +16,7 @@ function dataTabel() {
           <td>${item.namaBarang}</td>
           <td><span class="badge">${item.jenisBarang}</span></td>
           <td>${item.edisi}</td>
-          <td><span class="stok-badge ${getStokClass(item.stok)}">${
+          <td><span class="stok-badge ${jumlahStok(item.stok)}">${
       item.stok
     } unit</span></td>
           <td><button class="btn-details" onclick="showDetail(${index})">Detail</button></td>
@@ -53,7 +53,7 @@ function showDetail(index) {
     </div>
     <div class="detail-item">
       <div class="detail-label">Stok:</div>
-      <div class="detail-value"><span class="stok-badge ${getStokClass(
+      <div class="detail-value"><span class="stok-badge ${jumlahStok(
         item.stok
       )}">${item.stok} unit</span></div>
     </div>

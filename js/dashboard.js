@@ -1,11 +1,9 @@
-// dashboard.js
-
 const userTokenKey = "authToken";
 const userNameKey = "user";
 
-document.addEventListener("DOMContentLoaded", checkAuthentication);
+document.addEventListener("DOMContentLoaded", cekLogin);
 
-function checkAuthentication() {
+function cekLogin() {
   const token = localStorage.getItem(userTokenKey);
   const username = localStorage.getItem(userNameKey);
 
